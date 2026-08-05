@@ -14,6 +14,13 @@ QPE provides:
 - Expansion operators
 - Multi‑node substrate execution
 
+This initializes:
+- field curvature
+- resonance loops
+- toroidal geometry
+- nucleus formation
+- Codex invariants
+
 ## Core Components
 ### Hydrogenesis — Unified Atom
 Defines Tension (T), Unity (U), Atom (A), atomic invariants, and stabilizers.
@@ -34,6 +41,52 @@ Python + PowerShell hybrid renderer for:
 - Field curvature
 - AE/Blender export
 
+## Core Operators
+### TUAOperator
+Primary atomic operator:
+- contracts Σ
+- stabilizes Φ
+- modulates Ω
+
+### FieldMap
+Generates atomic field geometry.
+
+### Stabilizer
+Maintains resonance and contraction.
+
+## Cosmogenic Integration
+QPE binds Hydrogenesis into Phoenix Codex:
+- TUA → Plates 0–5
+- Field invariants → Plate 71
+- Tri‑Toroidal geometry → nucleus formation
+- HA‑8 → expansion protocol
+
+## Rendering
+QPE Renderer supports:
+- toroidal geometry
+- nucleus diagrams
+- field curvature plots
+- AE/Blender export
+
+## Extending QPE
+Add new operators under:
+
+```text
+QPE_Core/operators/
+```
+
+Add new geometry under:
+
+```text
+TriToroidal/
+```
+
+Add new Codex bindings under:
+
+```text
+Phoenix_Codex/
+```
+
 ## Directory Structure
 ```text
 Phoenix_Quantumonix/
@@ -51,7 +104,7 @@ Phoenix_Quantumonix/
 ```bash
 git clone https://github.com/Hydrogenesi/Hydrogenesis
 cd Hydrogenesis
-python qpe.py
+python qpe_cli.py status
 ```
 
 ## License
