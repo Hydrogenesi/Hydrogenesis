@@ -16,19 +16,7 @@ PLATES = {
 
 def render_plate(n: int) -> str:
     title = PLATES.get(n, f"Plate {n}: Unspecified")
-    return (
-        f"# Plate {n}
-
-"
-        f"**Title:** {title}
-
-"
-        "---
-
-"
-        "(Insert geometry, invariants, and operators here.)
-"
-    )
+    return f"# Plate {n}\n\n**Title:** {title}\n\n---\n\n(Insert geometry, invariants, and operators here.)\n"
 
 
 def generate_all(output_dir: str = "Phoenix_Codex/plates") -> None:
