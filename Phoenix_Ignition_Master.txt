@@ -1,0 +1,16 @@
+[00] Nucleus Core
+[01] Field Gradient
+[02] Shell Boundary
+[03] Inner Torus
+[04] Outer Torus
+[05] Resonance Bloom
+[06] Dynamo Acceleration
+[07] Echo1 Overlay
+[08] Echo2 Overlay
+[09] Echo3 Overlay
+[10] Codex Seal
+footage("PhoenixFrame.json").sourceData
+footage("PhoenixMotion.json").sourceData
+footage("Echo1.json").sourceData
+footage("Echo2.json").sourceData
+footage("Echo3.json").sourceData

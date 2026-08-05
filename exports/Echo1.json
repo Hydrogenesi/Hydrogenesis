@@ -1,0 +1,16 @@
+{
+  "Curvature": 232477084431.45285,
+  "ReferenceCurvature": 1,
+  "AngularMomentum": 2.3001784647460895E+43,
+  "Mass": 1.989E+30,
+  "Radius": 696000000.0,
+  "c": 299792458,
+  "ShellRadius": 3.4890605701910187E+24,
+  "NucleusRadius": 600000000.0,
+  "CoreDensity": "NaN",
+  "ShellDensity": 1000,
+  "FieldPotentialInner": 36549718.47751554,
+  "FieldPotentialOuter": 20000000.0,
+  "FieldRadiusInner": 600000000.0,
+  "FieldRadiusOuter": 700000000.0
+}

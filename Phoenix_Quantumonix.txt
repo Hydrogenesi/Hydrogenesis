@@ -1,0 +1,35 @@
+Phoenix_Quantumonix/
+ ├── Engine/
+ │    ├── Controllers/
+ │    ├── Expressions/
+ │    ├── Rigging/
+ │    └── Dynamics/
+ │
+ ├── AE_Timeline/
+ │    ├── Shots/
+ │    ├── ShotTracker/
+ │    ├── Precomps/
+ │    ├── RenderQueue/
+ │    └── Versions/
+ │
+ ├── ColorScript/
+ │    ├── Palettes/
+ │    ├── MoodBoards/
+ │    └── SceneGrades/
+ │
+ ├── SoundDesign/
+ │    ├── VO/
+ │    ├── SFX/
+ │    ├── Atmos/
+ │    └── Mixdowns/
+ │
+ ├── Fractal_Storyboard/
+ │    ├── Panels/
+ │    ├── Movements/
+ │    └── DynamoLayers/
+ │
+ └── Exports/
+      ├── MP4/
+      ├── MOV/
+      ├── PNG/
+      └── Stills/

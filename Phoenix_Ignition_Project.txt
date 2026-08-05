@@ -1,0 +1,32 @@
+Phoenix_Ignition_Project/
+│
+├── assets/
+│   ├── PhoenixFrame.json
+│   ├── PhoenixMotion.json
+│   ├── Echo1.json
+│   ├── Echo2.json
+│   ├── Echo3.json
+│   └── Codex_Ignition.txt
+│
+├── comps/
+│   ├── Phoenix_Ignition_Master.aep
+│   ├── SHOT_01_NucleusIgnition.aep
+│   ├── SHOT_02_FieldStirring.aep
+│   ├── SHOT_03_ShellRise.aep
+│   ├── SHOT_04_InnerTorus.aep
+│   ├── SHOT_05_OuterTorus.aep
+│   ├── SHOT_06_ResonanceBloom.aep
+│   ├── SHOT_07_DynamoAcceleration.aep
+│   ├── SHOT_08_Echo1.aep
+│   ├── SHOT_09_Echo2.aep
+│   ├── SHOT_10_Echo3.aep
+│   └── SHOT_11_CodexSeal.aep
+│
+├── color/
+│   └── Phoenix_ColorScript.pdf
+│
+├── sound/
+│   └── Phoenix_SoundCues.wav
+│
+└── docs/
+    └── Phoenix_Production_Binder.pdf

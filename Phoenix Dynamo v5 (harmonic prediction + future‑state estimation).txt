@@ -1,0 +1,66 @@
+function Invoke-PhoenixDynamoV5 {
+    param(
+        [PhoenixSystem]$System,
+        [int]$Iterations = 20,
+        [double]$Lambda = 0.1
+    )
+
+    for ($i = 1; $i -le $Iterations; $i++) {
+
+        $System.InnerTorusResonance  = $System.InnerTorusRadius  * 0.3
+        $System.MiddleTorusResonance = $System.MiddleTorusRadius * 0.2
+        $System.OuterTorusResonance  = $System.OuterTorusRadius  * 0.1
+
+        $System.TriTorusInterference =
+            ($System.InnerTorusResonance  * 0.5) +
+            ($System.MiddleTorusResonance * 0.3) +
+            ($System.OuterTorusResonance  * 0.2)
+
+        $System.ResonanceDamping = $System.TriTorusInterference / 25
+
+        $System.FlameEquilibrium = $System.Curvature * 0.1
+        $System.CoilEquilibrium  = $System.RadialTensionInner * 0.05
+
+        $System.DeltaOmega = ($System.Curvature * 0.5) +
+                             ($System.TriTorusInterference * 0.1) -
+                             $System.ResonanceDamping
+
+        $System.DeltaSigma = ($System.RadialTensionInner - $System.RadialTensionOuter) +
+                             ($System.TriTorusInterference * 0.05) -
+                             $System.CoilEquilibrium
+
+        $System.DeltaPhi   = ($System.AngularMomentum * 0.01) +
+                             ($System.TriTorusInterference * 0.02) -
+                             $System.FlameEquilibrium
+
+        $System.Curvature          += $Lambda * $System.DeltaOmega
+        $System.RadialTensionInner += $Lambda * $System.DeltaSigma
+        $System.AngularMomentum    += $Lambda * $System.DeltaPhi
+
+        $System.ContractedOmega = Invoke-Contraction -x $System.DeltaOmega -Scale 10.0
+        $System.ContractedSigma = Invoke-Contraction -x $System.DeltaSigma -Scale 10.0
+        $System.ContractedPhi   = Invoke-Contraction -x $System.DeltaPhi   -Scale 10.0
+
+        # harmonic decay toward attractor basin
+        $System.Curvature       += $System.HarmonicDecayRate * ($System.AttractorOmega  - $System.Curvature)
+        $System.AngularMomentum += $System.HarmonicDecayRate * ($System.AttractorPhi    - $System.AngularMomentum)
+        $sigmaCurrent = $System.RadialTensionInner - $System.RadialTensionOuter
+        $sigmaCurrent += $System.HarmonicDecayRate * ($System.AttractorSigma - $sigmaCurrent)
+        $System.RadialTensionInner = $sigmaCurrent + $System.RadialTensionOuter
+
+        # record history
+        $System.OmegaHistory += $System.Curvature
+        $System.SigmaHistory += $sigmaCurrent
+        $System.PhiHistory   += $System.AngularMomentum
+
+        # simple future‑state estimation (one step ahead)
+        $futureOmega = $System.Curvature + $Lambda * $System.DeltaOmega
+        $futureSigma = $sigmaCurrent     + $Lambda * $System.DeltaSigma
+        $futurePhi   = $System.AngularMomentum + $Lambda * $System.DeltaPhi
+
+        Write-Host "Iteration ${i}: Ω=$($System.Curvature) Σ=$sigmaCurrent Φ=$($System.AngularMomentum)"
+        Write-Host "  Predicted next Ω≈$futureOmega Σ≈$futureSigma Φ≈$futurePhi"
+    }
+
+    return $System
+}
