@@ -35,3 +35,24 @@ Python + PowerShell hybrid renderer for:
 - AE/Blender export
 
 ## Directory Structure
+```text
+Phoenix_Quantumonix/
+│
+├── Hydrogenesis/
+├── Phoenix_Codex/
+├── HA-8/
+├── QPE_Core/
+├── QPE_Renderer/
+├── QPE_Substrate/
+└── TriToroidal/
+```
+
+## Getting Started
+```bash
+git clone https://github.com/Hydrogenesi/Hydrogenesis
+cd Hydrogenesis
+python qpe.py
+```
+
+## License
+Phoenix Cosmogenic Framework © 2026 James Paul Stanley Jr.
