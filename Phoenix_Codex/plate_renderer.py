@@ -12,7 +12,12 @@ def render_plate_ascii(n, title):
 
 def render_plate_svg(n, title, output_path):
     svg = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="160" viewBox="0 0 400 160">
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="400"
+  height="160"
+  viewBox="0 0 400 160"
+>
   <rect width="400" height="160" fill="white" stroke="black" />
   <text x="20" y="40" font-size="24">Phoenix Codex — Plate {n}</text>
   <text x="20" y="80" font-size="18">Title: {title}</text>
