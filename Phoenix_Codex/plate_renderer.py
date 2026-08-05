@@ -11,7 +11,14 @@ def render_plate_ascii(n, title):
 
 
 def render_plate_svg(n, title, output_path):
-    svg = f"""<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"160\" viewBox=\"0 0 400 160\">\n  <rect width=\"400\" height=\"160\" fill=\"white\" stroke=\"black\" />\n  <text x=\"20\" y=\"40\" font-size=\"24\">Phoenix Codex — Plate {n}</text>\n  <text x=\"20\" y=\"80\" font-size=\"18\">Title: {title}</text>\n  <rect x=\"20\" y=\"100\" width=\"360\" height=\"40\" fill=\"none\" stroke=\"black\" />\n</svg>\n"""
+    svg = f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="160" viewBox="0 0 400 160">
+  <rect width="400" height="160" fill="white" stroke="black" />
+  <text x="20" y="40" font-size="24">Phoenix Codex — Plate {n}</text>
+  <text x="20" y="80" font-size="18">Title: {title}</text>
+  <rect x="20" y="100" width="360" height="40" fill="none" stroke="black" />
+</svg>
+"""
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(svg)
     print(f"🖼 SVG plate written to {output_path}")
