@@ -1,0 +1,9 @@
+Cold Fold Math — Version 1 — seal record, 18 December 2026
+Author: James Paul Stanley Jr. (IM_ME), ORCID 0000-0003-1898-6907
+One version. Includes the author's rulings: the +1 at 2π is a reset, not a return; one M-key (A.14), M-10 to M-16; no bang, only a swoosh of the seal.
+
+SHA-256
+1bdcf13f1e0ddb35cf60338b1dba6999915c1ebcb056dd9cf4db70a08154d4ce  Cold Fold Math - Version 1 Sealed.docx
+a4e882f0c5a9a0d3d6e4a96a02302af1e17a11cf22edd3fdfe52c41ff4a3402c  Origin_to_Elliptical_Revised.md
+509111c16bbfebc0550ff47ab7345270ee3f6da6050f1e7395e78df322821ed5  Appendix_A_Final.md
+1af3290715ae14ce0b263820be6e4c7db03f1f5498109f393ce97035d437872f  seal_block.md

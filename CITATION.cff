@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Cold Fold Signatures: preregistered observational test of handedness H, boundary B and secretion Q_s against survey-matched ΛCDM mocks (frozen pre-submission snapshot)"
+version: "2026-12-18"
+date-released: 2026-12-18
+authors:
+  - family-names: "Stanley"
+    given-names: "James Paul"
+    name-suffix: "Jr."
+    orcid: "https://orcid.org/0000-0003-1898-6907"
+    affiliation: "Hydrogenesi (independent researcher)"
+repository-code: "https://github.com/Hydrogenesi/Phoenix-2.0-Apex-Edition"
+keywords: [galaxy spin handedness, parity, group boundaries, galaxy structural covariance, LCDM mocks, preregistration, Galaxy Zoo DESI, Cold Fold, Hydrogenesis]
